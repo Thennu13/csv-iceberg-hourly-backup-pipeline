@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Dataset
+data/*.csv
+
+# Spark and Iceberg
+warehouse/
+spark-warehouse/
+metastore_db/
+
+# Kopia and backups
+kopia-repository/
+backups/
+snapshots/
+restore-test/
+
+# Logs and secrets
+*.log
+.env
+*.pem
+*.key
